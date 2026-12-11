@@ -17,3 +17,10 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+def main() -> None:
+    nombre = input("Como te llamas? ").strip()
+    if not nombre:
+        print("No has escrito ningun nombre.")
+        return
+    print(saludar(nombre))
+    print("Recuerda: cada cambio, un commit.")
